@@ -7,7 +7,7 @@ require (
 	github.com/cosmos/gosec/v2 v2.0.0-20230124142343-bf28a33fadf2
 	github.com/ethereum/go-ethereum v1.13.10
 	github.com/golangci/golangci-lint v1.55.2
-	github.com/google/addlicense v1.1.1
+	github.com/google/addlicense v1.2.0
 	github.com/matryer/moq v0.3.2
 	github.com/onsi/ginkgo/v2 v2.14.0
 	github.com/securego/gosec/v2 v2.18.2
